@@ -1,0 +1,4 @@
+module Specta {
+  header "Specta/Specta.h"
+  export *
+}
